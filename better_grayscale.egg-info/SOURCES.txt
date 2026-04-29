@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+better_grayscale/__init__.py
+better_grayscale/cli.py
+better_grayscale/converter.py
+better_grayscale.egg-info/PKG-INFO
+better_grayscale.egg-info/SOURCES.txt
+better_grayscale.egg-info/dependency_links.txt
+better_grayscale.egg-info/entry_points.txt
+better_grayscale.egg-info/requires.txt
+better_grayscale.egg-info/top_level.txt
+tests/test_converter.py

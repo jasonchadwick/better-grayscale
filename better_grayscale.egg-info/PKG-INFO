@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: better-grayscale
+Version: 0.1.0
+Summary: Convert academic papers to grayscale with better separation between colors
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: PyMuPDF>=1.24.0
+Requires-Dist: scikit-image>=0.22.0
+Requires-Dist: scikit-learn>=1.4.0
+Requires-Dist: scipy>=1.12.0
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: Pillow>=10.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: pytest-cov>=5.0.0; extra == "dev"
+Dynamic: license-file
+
+# better-grayscale
+Convert academic papers to grayscale with better separation between colors
