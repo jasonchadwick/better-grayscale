@@ -1,0 +1,6 @@
+PyMuPDF>=1.24.0
+scikit-image>=0.22.0
+scikit-learn>=1.4.0
+scipy>=1.12.0
+numpy>=1.26.0
+Pillow>=10.0.0
